@@ -8,7 +8,7 @@ This wiki will be primarily used to document the chassis, software, networking a
 * The chassis need to be tidy and aesthetically pleasing in the sense that there are no messy wires and there could also be some form of decoration added.
 
 ### Documentation
-For our chassis, we were initially provided with a pin board, two motors and two wheels, the raspberry pi and extra board for the motors and a camera. From this, we assembled this basic prototype and ensured that everything functioned. 
+For our chassis, we were initially provided with a pin board, two motors and two wheels, the raspberry pi, the RPI shield and a camera. From this, we assembled this basic prototype and ensured that everything functioned. 
 Our next design decision was to go with tracks over the basic wheels. This was decided because it would make the whole robot more stable and we hoped it would make it much easier to make 180-degree turns in the maze in quadrant 4.
 ![Robot with tracks](https://github.com/ngcharnon/Team1/blob/master/Basic%20chassis%20design.jpg)
 
